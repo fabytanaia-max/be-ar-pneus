@@ -1,169 +1,424 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pt-PT">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Be Ar Pneus | Pneus, Baterias e Serviços Auto em São Vicente</title>
-    <meta
-      name="description"
-      content="Be Ar Pneus em São Vicente: pneus, baterias, serviços e promoções com atendimento rápido por chamada."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Archivo+Black&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="hero" id="topo">
-      <div class="hero-overlay"></div>
-      <nav class="nav container">
-        <div class="brand" data-text="brand">Be Ar Pneus</div>
-        <div class="nav-links">
-          <a href="#servicos">Serviços</a>
-          <a href="#catalogo">Catálogo</a>
-          <a href="#promocoes">Promoções</a>
-          <a href="#contacto">Contacto</a>
-        </div>
-        <a class="btn primary call-link" href="#">Ligar agora</a>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Be Ar Pneus · Pneus, Baterias e Serviços Auto · São Vicente</title>
+  <meta name="description" content="Pneus, baterias e serviços auto em Mindelo, São Vicente. Marcas premium (Bridgestone, Michelin, Goodyear, Pirelli). Atendimento rápido por telefone." />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="Be Ar Pneus · São Vicente" />
+  <meta property="og:description" content="Pneus, baterias e serviços auto em Mindelo. Atendimento rápido com marcas premium." />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="business:contact_data:locality" content="Mindelo" />
+  <meta property="business:contact_data:region" content="São Vicente" />
+  <meta property="business:contact_data:country_name" content="Cabo Verde" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <!-- Grain + ambient -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a href="#topo" class="brand">
+        <span class="brand__mark">B/A</span>
+        <span class="brand__name">BE AR PNEUS</span>
+      </a>
+      <nav class="topbar__nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#marcas">Marcas</a>
+        <a href="#galeria">Trabalhos</a>
+        <a href="#local">Onde estamos</a>
       </nav>
+      <a class="btn btn--call call-link" href="tel:+2382323629">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        Ligar agora
+      </a>
+    </div>
+  </header>
 
-      <section class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow" data-text="eyebrow">São Vicente, Cabo Verde</p>
-          <h1 data-text="headline">Pneus e baterias com atendimento rápido e confiável.</h1>
-          <p class="lead" data-text="subheadline">
-            Encontre as melhores opções para o seu carro e fale com a equipa da Be Ar Pneus em poucos cliques.
-          </p>
-          <div class="offer-banner" id="hero-offer"></div>
-          <div class="cta-row">
-            <a class="btn primary call-link" data-text="primaryCta" href="#">Ligar para pedir cotação</a>
-            <a class="btn ghost" href="#catalogo">Ver catálogo</a>
-          </div>
-          <div class="hero-badges" id="hero-badges"></div>
-        </div>
-
-        <aside class="hero-card">
-          <h2>Resposta rápida</h2>
-          <p>Atendimento para pneus, baterias e serviços auto no mesmo lugar.</p>
-          <ul>
-            <li>Cotação rápida por telefone</li>
-            <li>Orientação por medida e marca</li>
-            <li>Promoções sazonais</li>
-          </ul>
-          <a class="btn soft call-link" href="#">Ligar agora</a>
-        </aside>
-      </section>
-    </header>
-
-    <main>
-      <section class="section container" id="galeria">
-        <div class="section-head">
-          <h2>Posts e campanhas reais</h2>
-          <p>Visual e linguagem da marca Be Ar Pneus usados nas comunicações recentes.</p>
-        </div>
-        <div class="gallery-grid">
-          <img src="assets/real-posts/post-1.webp" alt="Post da Be Ar Pneus sobre revisão de pneus" />
-          <img src="assets/real-posts/post-2.webp" alt="Post da Be Ar Pneus com foco em pneus novos" />
-          <img src="assets/real-posts/post-3.webp" alt="Post da Be Ar Pneus com campanha comercial" />
-          <img src="assets/real-posts/post-4.webp" alt="Post da Be Ar Pneus sobre segurança na estrada" />
-        </div>
-      </section>
-
-      <section class="section container" id="servicos">
-        <div class="section-head">
-          <h2>Serviços principais</h2>
-          <p>Solução completa para manter o seu veículo pronto para a estrada.</p>
-        </div>
-        <div class="cards" id="services-list"></div>
-      </section>
-
-      <section class="section alt" id="mais-pedidos">
-        <div class="container">
-          <div class="section-head">
-            <h2>Pneus mais pedidos</h2>
-            <p>Medidas e categorias mais procuradas por clientes em São Vicente.</p>
-          </div>
-          <div class="cards" id="popular-list"></div>
-        </div>
-      </section>
-
-      <section class="section alt" id="catalogo">
-        <div class="container">
-          <div class="section-head">
-            <h2>Catálogo em destaque</h2>
-            <p>Pneus, baterias e acessórios para diferentes necessidades.</p>
-          </div>
-          <div class="cards" id="catalog-list"></div>
-        </div>
-      </section>
-
-      <section class="section container" id="marcas">
-        <div class="section-head">
-          <h2>Marcas e confiança</h2>
-          <p>Trabalhamos com opções reconhecidas para maior segurança e desempenho.</p>
-        </div>
-        <div class="brands" id="brands-list"></div>
-      </section>
-
-      <section class="section alt" id="promocoes">
-        <div class="container">
-          <div class="section-head">
-            <h2>Promoções da semana</h2>
-            <p>Ofertas para facilitar a manutenção do seu carro.</p>
-          </div>
-          <div class="cards" id="offers-list"></div>
-        </div>
-      </section>
-
-      <section class="section container" id="diferenciais">
-        <div class="section-head">
-          <h2>Por que escolher a Be Ar Pneus</h2>
-        </div>
-        <div class="cards" id="benefits-list"></div>
-      </section>
-
-      <section class="section alt" id="local">
-        <div class="container">
-          <div class="section-head">
-            <h2>Be Ar em São Vicente</h2>
-            <p>Atendimento local com foco em rapidez, orientação técnica e confiança.</p>
-          </div>
-          <div class="cards" id="local-proof-list"></div>
-        </div>
-      </section>
-
-      <section class="section container" id="depoimentos">
-        <div class="section-head">
-          <h2>Opinião dos clientes</h2>
-        </div>
-        <div class="cards" id="testimonials-list"></div>
-      </section>
-
-      <section class="section cta" id="contacto">
-        <div class="container cta-box">
-          <div>
-            <h2 data-text="finalTitle">Precisa de cotação rápida para o seu veículo?</h2>
-            <p data-text="finalText">Ligue agora e receba orientação rápida para pneus, baterias e serviços.</p>
-          </div>
-          <div class="cta-actions">
-            <a class="btn primary call-link" data-text="finalCta" href="#">Ligar agora</a>
-            <p class="contact-line" id="contact-line"></p>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="container">
-        <p data-text="footer">Be Ar Pneus - São Vicente, Cabo Verde</p>
+  <main id="topo">
+    <!-- ============================================================
+         HERO — cinematic automotive
+         ============================================================ -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <picture>
+          <source srcset="assets/hero.webp" type="image/webp" />
+          <img src="assets/hero.jpg" alt="" loading="eager" decoding="async" />
+        </picture>
+        <div class="hero__overlay"></div>
       </div>
-    </footer>
 
-    <a class="floating-call call-link" href="#" aria-label="Ligar para Be Ar Pneus">Ligar agora</a>
+      <div class="container hero__inner">
+        <p class="kicker reveal">
+          <span class="kicker__dot"></span>
+          São Vicente · Mindelo · Cabo Verde
+        </p>
 
-    <script src="scripts.js"></script>
-  </body>
+        <h1 class="display reveal" data-delay="80">
+          O seu carro <em>pronto pra estrada,</em><br />
+          <span class="display__strong">sem dor de cabeça.</span>
+        </h1>
+
+        <p class="lead reveal" data-delay="180">
+          Pneus, baterias e serviços auto com atendimento direto.
+          Marcas reconhecidas, orientação técnica e resposta rápida —
+          numa ligação você fala com quem entende e resolve.
+        </p>
+
+        <div class="hero__actions reveal" data-delay="260">
+          <a class="btn btn--primary call-link" href="tel:+2382323629">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Ligar para cotação
+            <span class="btn__phone">+238 232 3629</span>
+          </a>
+          <a class="btn btn--ghost" href="#servicos">Ver serviços</a>
+        </div>
+
+        <div class="hero__chips reveal" data-delay="340">
+          <span>Pneus</span>
+          <span>Baterias</span>
+          <span>Serviços auto</span>
+          <span>Cotação rápida</span>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true">
+          <span>Scroll</span>
+          <span class="hero__scroll-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MARQUEE marcas
+         ============================================================ -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Bridgestone</span><span>·</span>
+        <span>Michelin</span><span>·</span>
+        <span>Goodyear</span><span>·</span>
+        <span>Hankook</span><span>·</span>
+        <span>Pirelli</span><span>·</span>
+        <span>Bridgestone</span><span>·</span>
+        <span>Michelin</span><span>·</span>
+        <span>Goodyear</span><span>·</span>
+        <span>Hankook</span><span>·</span>
+        <span>Pirelli</span><span>·</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVIÇOS — estruturado
+         ============================================================ -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker__dot"></span> Serviços</p>
+          <h2 class="display display--md">
+            Solução completa<br />para o seu veículo.
+          </h2>
+        </header>
+
+        <div class="services">
+          <article class="service-card reveal">
+            <span class="service-card__num">01</span>
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/>
+                <line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/>
+                <line x1="4" y1="12" x2="2" y2="12"/><line x1="22" y1="12" x2="20" y2="12"/>
+              </svg>
+            </div>
+            <h3>Venda de pneus</h3>
+            <p>Pneus para cidade, estrada e carga leve. Orientação por medida, marca e tipo de uso real.</p>
+          </article>
+
+          <article class="service-card reveal" data-delay="80">
+            <span class="service-card__num">02</span>
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2"/>
+                <line x1="8" y1="3" x2="8" y2="7"/>
+                <line x1="16" y1="3" x2="16" y2="7"/>
+                <line x1="6" y1="14" x2="10" y2="14"/>
+                <line x1="14" y1="12" x2="18" y2="12"/>
+                <line x1="14" y1="16" x2="18" y2="16"/>
+                <line x1="16" y1="14" x2="16" y2="14"/>
+              </svg>
+            </div>
+            <h3>Baterias auto</h3>
+            <p>Troca rápida de bateria com recomendação adequada ao tipo do seu veículo e perfil de uso.</p>
+          </article>
+
+          <article class="service-card reveal" data-delay="160">
+            <span class="service-card__num">03</span>
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3>Serviços auto</h3>
+            <p>Acessórios e manutenção preventiva. Falamos a sua língua e ajudamos a tomar a melhor decisão.</p>
+          </article>
+
+          <article class="service-card reveal" data-delay="240">
+            <span class="service-card__num">04</span>
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h3>Apoio técnico</h3>
+            <p>Orientação por chamada para escolher o melhor custo-benefício pro seu caso. Sem enrolação.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         COMO FUNCIONA — processo (Hormozi clarity)
+         ============================================================ -->
+    <section class="section section--soft">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker__dot"></span> Como funciona</p>
+          <h2 class="display display--md">
+            Em 3 passos, do <em>telefone</em> à estrada.
+          </h2>
+        </header>
+
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Você liga</h3>
+            <p>Conta o que precisa: pneu furado, troca completa, bateria fraca, dúvida técnica. <strong>+238 232 3629</strong>.</p>
+          </div>
+          <div class="step reveal" data-delay="80">
+            <span class="step__num">02</span>
+            <h3>Diagnóstico rápido</h3>
+            <p>Equipa avalia, confirma medidas e disponibilidade no momento. Sem deixar você esperando dias.</p>
+          </div>
+          <div class="step reveal" data-delay="160">
+            <span class="step__num">03</span>
+            <h3>Resolvido</h3>
+            <p>Você passa na loja em Mindelo, instala ou troca, e segue viagem com o carro pronto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         GALERIA — posts reais Instagram
+         ============================================================ -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker__dot"></span> Trabalhos & campanhas</p>
+          <h2 class="display display--md">
+            Movimento <em>real</em> da loja.
+          </h2>
+          <p class="lead lead--center">
+            Posts e campanhas recentes da Be Ar Pneus.
+            Acompanhe também no <a href="https://www.instagram.com/be.ar_pneus/" target="_blank" rel="noreferrer noopener">@be.ar_pneus</a>.
+          </p>
+        </header>
+
+        <div class="gallery">
+          <a class="gallery__item reveal" href="https://www.instagram.com/be.ar_pneus/" target="_blank" rel="noreferrer noopener">
+            <img src="assets/real-posts/post-1.webp" alt="Post Be Ar Pneus" loading="lazy" />
+          </a>
+          <a class="gallery__item reveal" data-delay="60" href="https://www.instagram.com/be.ar_pneus/" target="_blank" rel="noreferrer noopener">
+            <img src="assets/real-posts/post-2.webp" alt="Post Be Ar Pneus" loading="lazy" />
+          </a>
+          <a class="gallery__item reveal" data-delay="120" href="https://www.instagram.com/be.ar_pneus/" target="_blank" rel="noreferrer noopener">
+            <img src="assets/real-posts/post-3.webp" alt="Post Be Ar Pneus" loading="lazy" />
+          </a>
+          <a class="gallery__item reveal" data-delay="180" href="https://www.instagram.com/be.ar_pneus/" target="_blank" rel="noreferrer noopener">
+            <img src="assets/real-posts/post-4.webp" alt="Post Be Ar Pneus" loading="lazy" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MARCAS — premium row
+         ============================================================ -->
+    <section class="section section--dark" id="marcas">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker__dot"></span> Marcas trabalhadas</p>
+          <h2 class="display display--md">
+            Marcas <em>reconhecidas mundialmente.</em>
+          </h2>
+          <p class="lead lead--center">
+            Quem instala pneu de qualidade reduz desgaste, aumenta segurança e roda mais tranquilo.
+          </p>
+        </header>
+
+        <div class="brands-grid reveal">
+          <span class="brand-pill">Bridgestone</span>
+          <span class="brand-pill">Michelin</span>
+          <span class="brand-pill">Goodyear</span>
+          <span class="brand-pill">Hankook</span>
+          <span class="brand-pill">Pirelli</span>
+          <span class="brand-pill brand-pill--dim">+ outras marcas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         POR QUE — benefits (Hormozi value)
+         ============================================================ -->
+    <section class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker__dot"></span> Por que Be Ar</p>
+          <h2 class="display display--md">
+            Atendimento <em>local de verdade.</em>
+          </h2>
+        </header>
+
+        <div class="benefits">
+          <article class="benefit reveal">
+            <div class="benefit__icon">⚡</div>
+            <h3>Resposta rápida</h3>
+            <p>Você liga, alguém atende. Cotação direta, sem orçamento de 3 dias.</p>
+          </article>
+          <article class="benefit reveal" data-delay="60">
+            <div class="benefit__icon">🛡</div>
+            <h3>Foco em segurança</h3>
+            <p>Recomendação alinhada ao uso real e às condições de estrada de São Vicente.</p>
+          </article>
+          <article class="benefit reveal" data-delay="120">
+            <div class="benefit__icon">📍</div>
+            <h3>Atendimento local</h3>
+            <p>Negócio em Mindelo. Você fala com quem instala, não com central de call center.</p>
+          </article>
+          <article class="benefit reveal" data-delay="180">
+            <div class="benefit__icon">⚖</div>
+            <h3>Custo-benefício</h3>
+            <p>Ajudamos a escolher a melhor opção para o seu orçamento e necessidade real.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         IMAGEM CINEMATOGRÁFICA + INFO LOCAL
+         ============================================================ -->
+    <section class="section local-section" id="local">
+      <div class="container local-grid">
+        <div class="local-photo reveal">
+          <picture>
+            <source srcset="assets/service-1.webp" type="image/webp" />
+            <img src="assets/service-1.jpg" alt="Serviço Be Ar Pneus em Mindelo" loading="lazy" />
+          </picture>
+        </div>
+        <div class="local-copy reveal" data-delay="80">
+          <p class="kicker"><span class="kicker__dot"></span> Onde estamos</p>
+          <h2 class="display display--md">
+            Mindelo,<br /><em>São Vicente.</em>
+          </h2>
+          <p>
+            Quando o seu carro precisa, é mais fácil falar com quem está aqui há anos do que esperar uma resposta de fora.
+            <strong>Atendemos por telefone</strong> e recebemos na loja com agilidade.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <span>Telefone</span>
+              <a href="tel:+2382323629">+238 232 3629</a>
+            </li>
+            <li>
+              <span>Email</span>
+              <a href="mailto:bearpneus@gmail.com">bearpneus@gmail.com</a>
+            </li>
+            <li>
+              <span>Instagram</span>
+              <a href="https://www.instagram.com/be.ar_pneus/" target="_blank" rel="noreferrer">@be.ar_pneus</a>
+            </li>
+            <li>
+              <span>Localização</span>
+              <a href="https://www.google.com/maps/search/Be+Ar+Pneus+Mindelo+Sao+Vicente" target="_blank" rel="noreferrer">Mindelo, São Vicente</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA FINAL
+         ============================================================ -->
+    <section class="section cta-final-wrap">
+      <div class="container">
+        <div class="cta-final reveal">
+          <p class="kicker"><span class="kicker__dot"></span> Próximo passo</p>
+          <h2 class="display display--md">
+            Carro precisa de cuidado?<br /><em>Liga agora.</em>
+          </h2>
+          <p class="cta-final__text">
+            Pneu novo, troca de bateria, dúvida técnica.
+            Resposta direta, sem rodeio.
+          </p>
+          <a class="btn btn--primary btn--lg call-link" href="tel:+2382323629">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Ligar para Be Ar Pneus
+            <span class="btn__phone">+238 232 3629</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="brand__mark">B/A</span>
+          <div>
+            <p class="footer__name">Be Ar Pneus</p>
+            <p class="footer__tag">Pneus · Baterias · Serviços auto · Mindelo, São Vicente</p>
+          </div>
+        </div>
+        <div class="footer__contact">
+          <p><a href="tel:+2382323629">+238 232 3629</a></p>
+          <p><a href="mailto:bearpneus@gmail.com">bearpneus@gmail.com</a></p>
+          <p><a href="https://www.instagram.com/be.ar_pneus/" target="_blank" rel="noreferrer">@be.ar_pneus</a></p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Be Ar Pneus · Todos os direitos reservados</p>
+        <p class="footer__credit">Site por <a href="https://fabytanaia-max.github.io/fabricio-tanaia-site/" target="_blank" rel="noreferrer">Fabrício Tanaia</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating call button -->
+  <a class="floating-call call-link" href="tel:+2382323629" aria-label="Ligar para Be Ar Pneus">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+  </a>
+
+  <script src="scripts.js"></script>
+</body>
 </html>
